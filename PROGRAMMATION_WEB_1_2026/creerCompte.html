@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créer un compte · Interface</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background: #faf9f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .signup {
+            text-align: center;
+            max-width: 480px;
+            width: 100%;
+        }
+
+        .icon {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            color: #2c8f6e;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1e1e2a;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #5e5e6e;
+            line-height: 1.5;
+            margin-bottom: 2rem;
+        }
+
+        hr {
+            width: 48px;
+            height: 2px;
+            background: #2c8f6e;
+            border: 0;
+            margin: 1.5rem auto;
+        }
+
+        .form-group {
+            text-align: left;
+            margin-bottom: 1.25rem;
+        }
+
+        label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1e1e2a;
+            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 0.85rem 0.75rem;
+            font-size: 1rem;
+            font-family: inherit;
+            background: white;
+            border: 1px solid #e0e0e5;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #2c8f6e;
+            box-shadow: 0 0 0 2px rgba(44, 143, 110, 0.1);
+        }
+
+        input::placeholder {
+            color: #c0c0c8;
+        }
+
+        .fake-button {
+            background: #2c8f6e;
+            color: white;
+            text-align: center;
+            padding: 0.85rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            margin-top: 1.5rem;
+            opacity: 0.6;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #aaaab3;
+        }
+
+        .login-link {
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            color: #8e8e9a;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .icon { font-size: 2.2rem; }
+            input { padding: 0.7rem 0.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="signup">
+        <div class="icon">✧</div>
+        <h1>créer un compte.</h1>
+        <p class="subtitle">rien à remplir · juste pour la forme</p>
+        <hr>
+
+        <div class="form-group">
+            <label>email</label>
+            <input type="email" placeholder="exemple@mail.com" value="" readonly disabled>
+        </div>
+
+        <div class="form-group">
+            <label>mot de passe</label>
+            <input type="password" placeholder="••••••••" value="" readonly disabled>
+        </div>
+
+        <div class="fake-button">créer (désactivé)</div>
+
+        <div class="login-link">
+            déjà un compte ? → connexion
+        </div>
+
+        <div class="footer">
+        
+        </div>
+    </div>
+</body>
+</html>

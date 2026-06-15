@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enseignant · Interface</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background: #faf9f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .dashboard {
+            text-align: center;
+            max-width: 640px;
+            width: 100%;
+        }
+
+        .icon {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            color: #2c5f8a;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1e1e2a;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.125rem;
+            color: #5e5e6e;
+            line-height: 1.5;
+            margin-bottom: 2rem;
+        }
+
+        hr {
+            width: 48px;
+            height: 2px;
+            background: #2c5f8a;
+            border: 0;
+            margin: 1.5rem auto;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-card {
+            text-align: center;
+            min-width: 100px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2c5f8a;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #8e8e9a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.25rem;
+        }
+
+        .class-list {
+            text-align: left;
+            display: inline-block;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .class-item {
+            color: #1e1e2a;
+            font-size: 1rem;
+            padding: 0.75rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 1px solid #e8e8ed;
+        }
+
+        .class-name {
+            font-weight: 500;
+        }
+
+        .class-status {
+            color: #2c5f8a;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #aaaab3;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .icon { font-size: 2.2rem; }
+            .subtitle { font-size: 1rem; }
+            .stat-number { font-size: 1.5rem; }
+            .class-item { font-size: 0.85rem; }
+            .stats { gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <div class="icon">👩‍🏫</div>
+        <h1>enseignant.</h1>
+        <p class="subtitle">vue rapide · rien de superflu</p>
+        <hr>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">24</div>
+                <div class="stat-label">élèves</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">4</div>
+                <div class="stat-label">classes</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">68%</div>
+                <div class="stat-label">présence</div>
+            </div>
+        </div>
+
+        <div class="class-list">
+            <div class="class-item">
+                <span class="class-name">Maths · Terminale</span>
+                <span class="class-status">12 devoirs</span>
+            </div>
+            <div class="class-item">
+                <span class="class-name">Algorithmique · L3</span>
+                <span class="class-status">8 devoirs</span>
+            </div>
+            <div class="class-item">
+                <span class="class-name">UI/Design · M1</span>
+                <span class="class-status">5 devoirs</span>
+            </div>
+            <div class="class-item">
+                <span class="class-name">Anglais · B2</span>
+                <span class="class-status">3 devoirs</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            
+        </div>
+    </div>
+</body>
+</html>

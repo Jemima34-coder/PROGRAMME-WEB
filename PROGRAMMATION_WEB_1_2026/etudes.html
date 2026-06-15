@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étude · Affiche</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background: #faf9f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .poster {
+            text-align: center;
+            max-width: 640px;
+            width: 100%;
+        }
+
+        .icon {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            color: #e03a3a;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1e1e2a;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.125rem;
+            color: #5e5e6e;
+            line-height: 1.5;
+            margin-bottom: 2rem;
+        }
+
+        hr {
+            width: 48px;
+            height: 2px;
+            background: #e03a3a;
+            border: 0;
+            margin: 1.5rem auto;
+        }
+
+        .study-list {
+            text-align: left;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .study-item {
+            color: #1e1e2a;
+            font-size: 1rem;
+            padding: 0.5rem 0;
+            display: flex;
+            gap: 1rem;
+            align-items: baseline;
+            border-bottom: 1px solid #e8e8ed;
+        }
+
+        .study-item .subject {
+            font-weight: 500;
+            min-width: 100px;
+        }
+
+        .study-item .percent {
+            color: #e03a3a;
+            font-weight: 600;
+            margin-left: auto;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #aaaab3;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .icon { font-size: 2.2rem; }
+            .subtitle { font-size: 1rem; }
+            .study-item { font-size: 0.85rem; }
+            .study-item .subject { min-width: 80px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <div class="icon"></div>
+        <h1>étudie.</h1>
+        <p class="subtitle">vous devez etudier en ligne</p>
+        <hr>
+
+        <div class="study-list">
+            <div class="study-item">
+                <span class="subject"></span>
+                <span class="percent"></span>
+            </div>
+            <div class="study-item">
+                <span class="subject"></span>
+                <span class="percent"></span>
+            </div>
+            <div class="study-item">
+                <span class="subject"></span>
+                <span class="percent"></span>
+            </div>
+            <div class="study-item">
+                <span class="subject"></span>
+                <span class="percent"></span>
+            </div>
+        </div>
+
+        <div class="footer">
+        
+        </div>
+    </div>
+</body>
+</html>

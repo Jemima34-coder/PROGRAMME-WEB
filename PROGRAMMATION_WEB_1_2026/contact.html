@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact · Interface</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background: #faf9f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .contact {
+            text-align: center;
+            max-width: 520px;
+            width: 100%;
+        }
+
+        .icon {
+            font-size: 3rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            color: #c97e5a;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1e1e2a;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #5e5e6e;
+            line-height: 1.5;
+            margin-bottom: 2rem;
+        }
+
+        hr {
+            width: 48px;
+            height: 2px;
+            background: #c97e5a;
+            border: 0;
+            margin: 1.5rem auto;
+        }
+
+        .contact-info {
+            text-align: left;
+            margin: 1.5rem 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: baseline;
+            gap: 1rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e8e8ed;
+            font-size: 1rem;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #1e1e2a;
+            min-width: 70px;
+        }
+
+        .info-value {
+            color: #5e5e6e;
+        }
+
+        .message-area {
+            text-align: left;
+            margin-top: 1.5rem;
+        }
+
+        .message-label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1e1e2a;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .message-box {
+            width: 100%;
+            padding: 0.85rem;
+            background: white;
+            border: 1px solid #e0e0e5;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            color: #5e5e6e;
+            resize: none;
+        }
+
+        .fake-button {
+            background: #c97e5a;
+            color: white;
+            text-align: center;
+            padding: 0.85rem;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            margin-top: 1.5rem;
+            opacity: 0.5;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #aaaab3;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .icon { font-size: 2.2rem; }
+            .info-item { font-size: 0.85rem; gap: 0.75rem; }
+            .info-label { min-width: 60px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="contact">
+        <div class="icon"></div>
+        <h1>contact.</h1>
+        <p class="subtitle"></p>
+        <hr>
+
+        <div class="contact-info">
+            <div class="info-item">
+                <span class="info-label">email</span>
+                <span class="info-value"></span>
+            </div>
+            <div class="info-item">
+                <span class="info-label"></span>
+                <span class="info-value"></span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">adresse</span>
+                <span class="info-value"></span>
+            </div>
+        </div>
+
+        <div class="message-area">
+            <div class="message-label">message</div>
+            <div class="message-box" readonly disabled>
+                
+            </div>
+        </div>
+
+        <div class="fake-button">envoyer (désactivé)</div>
+
+        <div class="footer">
+        
+        </div>
+    </div>
+</body>
+</html>
